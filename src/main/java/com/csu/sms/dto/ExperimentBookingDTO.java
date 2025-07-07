@@ -19,6 +19,7 @@ public class ExperimentBookingDTO {
     private LocalDateTime endTime;
 
     private Integer status;
+    private Integer approvalStatus;
 
     @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss")
     private LocalDateTime createdAt;
